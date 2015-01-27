@@ -1,1 +1,3 @@
-Welcome to the flightplan wiki!
+# Recipes
+
+- [[Git|Git]]
