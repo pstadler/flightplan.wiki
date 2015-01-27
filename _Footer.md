@@ -1,1 +1,1 @@
-Flightplan support is available on [Gitter](https://gitter.im/pstadler/flightplan)
+Flightplan support is available on [Gitter](https://gitter.im/pstadler/flightplan).
