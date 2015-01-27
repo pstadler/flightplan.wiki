@@ -1,3 +1,3 @@
-# Recipes
+**Recipes**
 
 - [[Git|Git]]
