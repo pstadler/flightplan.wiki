@@ -17,7 +17,7 @@ plan.local(function(local) {
   var branchName = local.git('rev-parse --abbrev-ref HEAD').stdout.trim();
   var localRefHash = local.git('rev-parse HEAD').stdout.trim();
   var remoteRefHash =  local.git('ls-remote origin -h refs/heads/' +
-                                          branchName).stdout.substr(0, 40);
+                                          branchName + ' | cut -f1').stdout;
   if(localRefHash !== remoteRefHash) {
     local.log('Your local repository is not up-to-date. Sync with remote first.');
     plan.abort();
@@ -25,7 +25,7 @@ plan.local(function(local) {
 }); 
 ```
 
-**Only allow the master branch to be deployed to production**
+**Only allow the master branch to be deployed to the production target**
 
 ```javascript
 plan.local(function(local) {
